@@ -11,6 +11,10 @@ Installation
 Create SSH key for praticular machine
 -------------------------------------
 ssh-keygen (Later i will provide the full details)
+1. Enter the file name to save key in particular loaction (/home/vinod/.ssh/id_rsa)
+2. Enter passphrase --> Enter/ confrom --> Enter
+3. GO to --> /home/vinod/.ssh/id_rsa --> Open id_rsa.pub --> copy the key
+4. Go to GITHUB --> settings --> SSH and GPH keys **(if you add key here that means this global key for all your repositories)**
 
 Clone Reprository from Git account
 ----------------------------------
