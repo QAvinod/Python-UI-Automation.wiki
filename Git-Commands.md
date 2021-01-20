@@ -26,3 +26,6 @@ git clone git@github.com:QAvinod/Python-UI-Automation.git
 3. git checkout **branch name**
 4. Git pull
 5. git push origin **branch name**
+
+# store your credentials before push
+git config credential.helper store
